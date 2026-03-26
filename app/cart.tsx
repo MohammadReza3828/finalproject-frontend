@@ -4,7 +4,7 @@ import { useCart } from "../context/CartContext";
 
 // cart screen showing selected tutorials
 export default function CartScreen() {
-  const { cart, removeFromCart, getTotalPrice } = useCart(); // get cart data and functions
+  const { cart, removeFromCart, getTotalPrice } = useCart(); 
 
   return (
     <View style={styles.container}>
@@ -18,7 +18,7 @@ export default function CartScreen() {
             <Text style={styles.name}>{item.tutorial.name}</Text>
             <Text>Price: {item.tutorial.price}</Text>
             <Text>Quantity: {item.quantity}</Text>
-            <Text>Total: {Number(item.tutorial.price) * item.quantity}</Text> {/* calculate total per item */}
+            <Text>Total: {Number(item.tutorial.price) * item.quantity}</Text>
 
             {/* remove item from cart */}
             <Pressable
@@ -29,7 +29,7 @@ export default function CartScreen() {
             </Pressable>
           </View>
         )}
-        ListEmptyComponent={<Text>Your cart is empty.</Text>} // shown when cart has no items
+        ListEmptyComponent={<Text>Your cart is empty.</Text>} 
       />
 
       {/* display total price of all items */}
